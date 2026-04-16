@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">Gerenciador de Despesas</string>
+
+    <string name="titulo_app">Gerenciador de Despesas Pessoais</string>
+
+    <string name="hint_descricao">Descrição</string>
+    <string name="hint_valor">Valor</string>
+    <string name="hint_data">Data</string>
+
+    <string name="texto_categoria">Categoria</string>
+    <string name="texto_forma_pagamento">Forma de pagamento</string>
+    <string name="texto_foi_paga">Foi paga?</string>
+
+    <string name="texto_salvar">Salvar</string>
+    <string name="texto_atualizar">Atualizar</string>
+
+    <string name="texto_filtro_categoria">Filtrar por categoria</string>
+    <string name="texto_lista_despesas">Lista de despesas</string>
+
+    <string name="msg_campos_obrigatorios">Preencha os campos obrigatórios corretamente!</string>
+    <string name="msg_despesa_salva">Despesa salva!</string>
+    <string name="msg_erro_salvar">Erro ao salvar!</string>
+    <string name="msg_despesa_atualizada">Despesa atualizada!</string>
+    <string name="msg_erro_atualizar">Erro ao atualizar!</string>
+    <string name="msg_despesa_excluida">Despesa excluída!</string>
+
+    <string name="texto_status_paga">Paga</string>
+    <string name="texto_status_pendente">Pendente</string>
+
+    <string name="titulo_opcao_excluir">Opção</string>
+    <string name="msg_confirmar_exclusao">Deseja excluir esta despesa?</string>
+    <string name="texto_excluir">Excluir</string>
+    <string name="texto_cancelar">Cancelar</string>
+</resources>

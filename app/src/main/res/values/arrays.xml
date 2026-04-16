@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="opcoes_categoria">
+        <item>Selecione a categoria</item>
+        <item>Alimentação</item>
+        <item>Transporte</item>
+        <item>Lazer</item>
+        <item>Saúde</item>
+        <item>Contas</item>
+    </string-array>
+
+    <string-array name="opcoes_forma_pagamento">
+        <item>Dinheiro</item>
+        <item>Pix</item>
+        <item>Débito</item>
+        <item>Crédito</item>
+    </string-array>
+
+    <string-array name="opcoes_filtro_categoria">
+        <item>Todas</item>
+        <item>Alimentação</item>
+        <item>Transporte</item>
+        <item>Lazer</item>
+        <item>Saúde</item>
+        <item>Contas</item>
+    </string-array>
+</resources>
